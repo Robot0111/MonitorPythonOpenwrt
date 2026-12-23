@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.p12
+*.keystore
+*.jks
+/r86s-monitor/config.json
+/r86s-monitor/ssh_config
+/r86s-monitor/known_hosts
+/r86s-monitor/aws_ed25519*
+/r86s-monitor/alerts-config.json

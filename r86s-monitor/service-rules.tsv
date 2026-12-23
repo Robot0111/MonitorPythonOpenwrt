@@ -1,0 +1,5 @@
+# 手动服务规则。保存为 UTF-8，三列用 Tab 分隔。
+# ip 精确目标 IP；domain 匹配域名及其子域；exact 只匹配完整域名。
+# ip	203.0.113.20	示例服务
+# domain	example.com	示例服务
+# exact	video.example.com	示例视频

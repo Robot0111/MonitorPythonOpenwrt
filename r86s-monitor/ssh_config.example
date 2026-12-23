@@ -1,0 +1,16 @@
+Host r86s-aws
+    HostName archive.example.com
+    Port 22
+    User ubuntu
+    IdentityFile /etc/r86s-monitor/aws_ed25519
+    IdentitiesOnly yes
+    BatchMode yes
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+    StrictHostKeyChecking yes
+    UserKnownHostsFile /etc/r86s-monitor/known_hosts
+    ConnectTimeout 10
+    ServerAliveInterval 30
+    ServerAliveCountMax 3
+    ExitOnForwardFailure yes
+    LogLevel ERROR

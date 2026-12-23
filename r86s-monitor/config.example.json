@@ -1,0 +1,20 @@
+{
+  "host_id": "r86s",
+  "root": "/fourT/openwrt-monitor",
+  "mount": "/fourT",
+  "uuid": "00000000-0000-4000-8000-000000000000",
+  "sample_seconds": 30,
+  "batch_seconds": 300,
+  "upload_seconds": 300,
+  "retention_days": 30,
+  "collect_docker_logs": false,
+  "collect_docker_metrics": false,
+  "min_free_bytes": 1073741824,
+  "ssh_config": "/etc/r86s-monitor/ssh_config",
+  "app_globs": [
+    "/var/log/cloudflared.log*",
+    "/var/log/smartdns/smartdns.log*",
+    "/var/log/log.smbd*",
+    "/var/log/log.nmbd*"
+  ]
+}
